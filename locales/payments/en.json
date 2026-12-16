@@ -1,0 +1,7 @@
+{
+  "payment_failed": "Payment failed. Do not pay again.",
+  "pay_upi": "Pay ₹500 via UPI",
+  "otp_expiry": "OTP expires in 10 minutes.",
+  "order_confirmed": "Order confirmed for {{name}}.",
+  "refund_done": "Refund of ₹250 processed."
+}

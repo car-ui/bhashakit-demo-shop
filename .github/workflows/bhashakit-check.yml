@@ -1,0 +1,20 @@
+name: BhashaKit Localization Check
+
+on:
+  pull_request:
+    paths:
+      - "locales/payments/**"
+
+jobs:
+  bhashakit-check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify Hindi payment translations (meaning, numbers, placeholders)
+        uses: car-ui/bhashakit@main
+        with:
+          source: "locales/payments/en.json"
+          target: "locales/payments/hi.json"
+          lang: "hi"
+          glossary: "UPI,OTP"
+          adaption_api_key: ${{ secrets.ADAPTION_API_KEY }}
