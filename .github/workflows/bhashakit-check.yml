@@ -9,7 +9,7 @@ jobs:
   bhashakit-check:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - name: Verify Hindi payment translations (meaning, numbers, placeholders)
         uses: car-ui/bhashakit@main
         with:
